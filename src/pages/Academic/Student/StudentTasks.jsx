@@ -58,8 +58,8 @@ const sampleTasks = [
   },
   {
     id: 5,
-    title: "Math Exercises",
-    subject: "Math A",
+    title: "Mathematics Exercises",
+    subject: "Mathematic A",
     dueDate: "2025-05-16",
     dueLimit: "23:59",
     submissionTime: "",

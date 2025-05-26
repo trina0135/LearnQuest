@@ -8,8 +8,8 @@ import DisciplineSubmissions from "../../../components/teacherAcademic/Disciplin
 // Content per subject (fixed or initial)
 const disciplinaData = {
   "historia-a": {
-    disciplina: "História A",
-    ano: "12th",
+    disciplina: "History A",
+    ano: "12º",
     turma: "B",
     chat: [
       {
@@ -61,8 +61,8 @@ const disciplinaData = {
     ],
   },
   "matematica-a": {
-    disciplina: "Matemática A",
-    ano: "11th",
+    disciplina: "Mathematics A",
+    ano: "11º",
     turma: "A",
     chat: [
       {

@@ -6,17 +6,17 @@ function TeacherClasses() {
   const [turmas, setTurmas] = useState([
     {
       id: "historia-a",
-      curso: "Humanidades",
+      curso: "Humanities",
       ano: "12º",
       turma: "B",
-      disciplina: "História A",
+      disciplina: "History A",
     },
     {
       id: "matematica-a",
-      curso: "Ciências e Tecnologias",
+      curso: "Science and Technology",
       ano: "11º",
       turma: "A",
-      disciplina: "Matemática A",
+      disciplina: "Mathematics A",
     },
   ]);
 
@@ -30,45 +30,45 @@ function TeacherClasses() {
   const [copyLink, setCopyLink] = useState(false);
 
   const courseSubjects = {
-    "Ciências e Tecnologias": [
-      "Português",
-      "Educação Física",
-      "Língua Estrangeira I ou II",
-      "Filosofia",
-      "Matemática A",
-      "Físico-Quimica A",
-      "Biologia e Geologia A",
-      "Geometria Descritiva A",
+    "Science and Technology": [
+      "Portuguese",
+      "Physical Education",
+      "Foreign Language I or II",
+      "Philosophy",
+      "Mathematics A",
+      "Physics and Chemistry A",
+      "Biology and Geology A",
+      "Descriptive Geometry A",
     ],
-    Humanidades: [
-      "Português",
-      "Educação Física",
-      "Língua Estrangeira I ou II",
-      "Filosofia",
-      "História A",
-      "Geografia A",
-      "Matemática Aplicada às Ciências Sociais",
-      "Língua Estrangeira II ou III",
+    Humanities: [
+      "Portuguese",
+      "Physical Education",
+      "Foreign Language I or II",
+      "Philosophy",
+      "History A",
+      "Geography A",
+      "Mathematics Applied to Social Sciences",
+      "Foreign Language II or III",
     ],
-    Economia: [
-      "Português",
-      "Educação Física",
-      "Língua Estrangeira I ou II",
-      "Filosofia",
-      "Matemática A",
-      "Economia A",
-      "Geografia A",
-      "História B",
+    Economics: [
+      "Portuguese",
+      "Physical Education",
+      "Foreign Language I or II",
+      "Philosophy",
+      "Mathematics A",
+      "Economics A",
+      "Geography A",
+      "History B",
     ],
-    Artes: [
-      "Português",
-      "Educação Física",
-      "Língua Estrangeira I ou II",
-      "Filosofia",
-      "Desenho A",
-      "Geometria Descritiva A",
-      "Matemática B",
-      "História e Cultura das Artes",
+    Arts: [
+      "Portuguese",
+      "Physical Education",
+      "Foreign Language I or II",
+      "Philosophy",
+      "Drawing A",
+      "Descriptive Geometry A",
+      "Mathematics B",
+      "History and Culture of the Arts",
     ],
   };
 
@@ -113,7 +113,7 @@ function TeacherClasses() {
       {showModal && (
         <div className="fixed inset-0 bg-black/30 backdrop-blur-sm flex justify-center items-center z-50">
           <div className="bg-white rounded-lg p-6 w-[40%] text-black shadow-lg">
-            <h2 className="text-2xl font-bold mb-6">Nova Turma</h2>
+            <h2 className="text-2xl font-bold mb-6">New Class</h2>
 
             <div className="grid grid-cols-2 gap-4 mb-6">
               {/* Curso */}
@@ -190,13 +190,13 @@ function TeacherClasses() {
 
             <div className="mb-4">
               <label className="block text-sm font-medium mb-1">
-                Adicionar Alunos
+                Add Students
               </label>
               <input
                 type="text"
                 value={studentsInput}
                 onChange={(e) => setStudentsInput(e.target.value)}
-                placeholder="nome@email.com"
+                placeholder="name@email.com"
                 className="w-full border rounded px-2 py-1"
               />
             </div>
@@ -210,7 +210,7 @@ function TeacherClasses() {
                 checked={copyLink}
                 onChange={() => setCopyLink(!copyLink)}
               />
-              <label htmlFor="copyLink">Copiar link</label>
+              <label htmlFor="copyLink">Copy link</label>
             </div>
 
             {/* Botões */}

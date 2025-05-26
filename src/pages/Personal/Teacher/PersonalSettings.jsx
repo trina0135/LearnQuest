@@ -22,7 +22,7 @@ function TeacherSettings() {
   const [activePanel, setActivePanel] = useState("Account");
 
   return (
-    <div className="pl-16 flex h-175 overflow-hidden">
+    <div className="pl-16 flex h-180 overflow-hidden">
       <SettingsNav active={activePanel} setActive={setActivePanel} />
 
       <div className="flex-1 overflow-y-auto p-8 bg-slate-100">
